@@ -2,12 +2,12 @@
 import Site from '../layouts/Site.astro';
 
 const email = 'contact@illusivelightworks.com';
-const updated = '16 November 2026';
+const updated = '30 November 2026';
 ---
 <Site title="Privacy Policy | Illusive Lightworks" description="What ILW Light Mapper and this website collect, why, and who sees it.">
 	<main class="legal">
 		<h1>Privacy Policy</h1>
-		<p class="lede">Last updated {updated}. This covers the ILW Light Mapper app (iPhone, iPad and Mac) and illusivelightworks.com, both made by Illusive Lightworks.</p>
+		<p class="lede">Last updated {updated}. This covers the ILW Light Mapper app (iPhone, iPad, Mac and Android) and illusivelightworks.com, both made by Illusive Lightworks.</p>
 
 		<h2>The short version</h2>
 		<ul>
@@ -18,14 +18,14 @@ const updated = '16 November 2026';
 		</ul>
 
 		<h2>What the app sends to us</h2>
-		<p>When you use the app it sends short usage reports to our server. Each one is tied to a random install ID the app makes for itself (not your Apple ID, name or phone number) and may include:</p>
+		<p>When you use the app it sends short usage reports to our server. Each one is tied to a random install ID the app makes for itself (not your Apple or Google account, name or phone number) and may include:</p>
 		<ul>
 			<li><strong>Your email address</strong>, which the app asks for the first time you open it. It is attached to your reports.</li>
-			<li><strong>The device and app:</strong> app version, whether it is iOS or macOS, the device model, and your time zone offset from UTC.</li>
+			<li><strong>The device and app:</strong> app version, whether it is iOS, macOS or Android, the device model, and your time zone offset from UTC.</li>
 			<li><strong>How the app is used:</strong> when a session starts and ends, how long the app is open, when it goes to the background, and how long you cast, mirror to a display or project.</li>
 			<li><strong>Projects, as counts and names of artwork, never the pictures:</strong> when you open, create, export or import a project, which artwork each grid uses, and how many grids, masks, videos, images and pieces of your own media it has, and whether warp paint is on.</li>
 			<li><strong>Downloads:</strong> which library artwork or online video you downloaded.</li>
-			<li><strong>Support taps:</strong> which support tier you tapped. Payment is handled entirely by Apple; we never see your card or Apple ID details.</li>
+			<li><strong>Support taps:</strong> which support tier you tapped. Payment is handled entirely by Apple or Google; we never see your card or account details.</li>
 		</ul>
 
 		<h2>What you choose to send</h2>
@@ -39,10 +39,11 @@ const updated = '16 November 2026';
 
 		<h2>Who else handles data</h2>
 		<ul>
-			<li><strong>Apple</strong> handles purchases and subscriptions, and its own App Store and device analytics under its privacy policy.</li>
+			<li><strong>Apple</strong> handles purchases and subscriptions on iPhone, iPad and Mac, and its own App Store and device analytics under its privacy policy.</li>
+			<li><strong>Google</strong> handles purchases and subscriptions on Android through Google Play, and its own Play Store and device analytics under its privacy policy.</li>
 			<li><strong>Supabase</strong> hosts the usage reports, emails and messages described above.</li>
 			<li><strong>Brevo</strong> sends our emails to people who gave us their address.</li>
-			<li><strong>Google</strong> (Apps Script and Sheets) receives emails and messages sent from the app.</li>
+			<li><strong>Google</strong> (Apps Script and Sheets) also receives emails and messages sent from the app.</li>
 			<li><strong>Backblaze</strong> serves the artwork library; downloading artwork is an ordinary web request that its servers can see.</li>
 			<li><strong>Pixabay</strong> provides the Online media videos. Searching and downloading there passes the words you search for and the video you pick through our server to Pixabay.</li>
 		</ul>
