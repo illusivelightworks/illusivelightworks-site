@@ -11,21 +11,29 @@ Shaders are visuals the app generates live. They animate forever, have no audio 
 
 1. Pick one from the **SHADERS** tab of the [artwork picker](/docs/step-1/artwork/).
 2. In Step 2, choose the **Shader** tool.
-3. Use the arrows at the top of the panel to choose the shader grid.
+3. Changes go to every shader grid while **Modify All Grids** is on. Switch it off and use the arrows to work on one grid.
 
 ## Controls
 
+<Screenshot name="shader-tool" alt="The Shader tool with Size, Speed and Spin, each with a BPM button" />
+
+Each shader has its own set of sliders.
+
 | Control | What it does |
 |---|---|
+| **Size** | How zoomed in the pattern is. |
 | **Speed** | How fast the animation runs. Zero freezes it, and changing it never makes the picture jump. |
-| **Scale** | How zoomed in the pattern is. |
-| **Reset** (trash can) | Puts the selected grid's sliders back to their defaults. |
+| **Spin** | Turns the pattern. The middle of the slider holds it still. |
+| **Energy** (some shaders) | How strongly it pulses. |
+| **Wander** (some shaders) | How much it drifts around. |
+| **Trash can** | Puts the sliders back to their defaults. |
 
-<Screenshot name="shader-tool" alt="The Shader tool" />
+## Move to the beat
+
+The **BPM** button beside a slider makes it follow the beat. The tempo itself is set in the [BPM tool](/docs/step-2/bpm/).
 
 ## Good to know
 
-- The Shader tool works on **one grid at a time**; there's no Modify All Grids here.
 - On a grid that isn't a shader the controls are disabled and the app says "This control only works for Shader grids".
 - Changing a grid's art starts its shader settings from the defaults again. Duplicating a grid keeps them.
 - Slider changes are saved with the project and can be undone.

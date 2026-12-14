@@ -20,44 +20,73 @@ The left panel has two lists:
 
 Tap an item to select it. Selecting a shape highlights where it is on the picture.
 
+<Screenshot name="mask-lists" alt="The MASKS and SHAPES lists with their + and − buttons" />
+
 :::tip[Press and hold to duplicate]
 Press and hold a **mask** or a **shape** in its list for about ¾ of a second to make a copy of it.
 :::
 
 ## Choosing which grids a mask affects
 
-Along the top, **MASK GRID: 1 2 3 …** shows a button for each grid. These buttons set which grids the **selected mask** applies to. They don't change the active grid. See [How it fits together](/docs/concepts/).
+Along the top, **MASK ON GRIDS** shows a button for each grid. These buttons set which grids the **selected mask** applies to. They don't change the active grid. See [How it fits together](/docs/concepts/).
+
+<Screenshot name="mask-grids" alt="MASK ON GRIDS with a numbered button for each grid" />
 
 ## Invert
 
-The **Invert** switch flips the selected mask: the art shows where the mask was hiding it, and hides where it was showing it.
+The **Invert** switch, on the **CONTROLS** tab, flips the selected mask: the art shows where the mask was hiding it, and hides where it was showing it.
 
 ## Moving and shaping a shape
 
-With a shape selected you have several ways to adjust it. Only one can be used at a time.
+With a shape selected you have several ways to adjust it. Only one can be used at a time. Two tabs under the lists choose between them:
 
-- **Corner pins:** four pins appear at the shape's corners. Drag them to stretch and skew the shape.
-- **Touch:** drag the shape with one finger, pinch and twist with two.
-- **Scale Controls / Rotation Controls:** switch these on (left panel) for width and height sliders and a rotation dial with arrows. These work with a mouse, so you don't need pinch gestures on a Mac.
+- **CORNERS:** four pins appear at the shape's corners. Drag them to stretch and skew the shape, or pick a corner and nudge it with the arrows.
+- **CONTROLS:** width and height sliders and a rotation dial with arrows. These work with a mouse, so you don't need pinch gestures on a Mac.
+- **Touch:** on either tab, drag the shape with one finger, pinch and twist with two.
+
+<Screenshot name="mask-adjust" alt="The CORNERS tab and the CONTROLS tab" />
 
 While you adjust, the panels step aside, and the mask is rebuilt when you let go.
 
 ## Shape Library
 
-Tap **Shape Library** to change what the selected shape looks like. Two tabs:
+Tap **SHAPE LIBRARY** to change what the selected shape looks like. It has two tabs:
 
-- **Shapes:** the built-in shapes (square, circle, star, heart and more).
-- **My Library:** shapes you've imported. Use **Import Custom Shape** to add an image as a shape.
+- **SHAPES:** the built-in shapes (square, circle, star, heart and more).
+- **MY LIBRARY:** shapes you've made or imported.
 
-Tap a thumbnail to use it, then **Accept**.
+Tap a thumbnail to use it, then **ACCEPT**.
 
-:::tip[Removing a shape from My Library]
-Press and hold a thumbnail in **My Library** for about half a second and a delete button appears. Any shape in a project that was using it falls back to the first built-in shape (the square).
-:::
+<Screenshot name="mask-library" alt="SHAPE LIBRARY, then the SHAPES tab with ACCEPT" />
 
-<Screenshot name="mask-delete-button" alt="The delete button after pressing and holding a My Library shape" />
+## Make your own shape
 
-<Screenshot name="mask-library" alt="The Shape Library, My Library tab" />
+In the Shape Library, tap the **picture button** beside **ACCEPT**, then choose:
+
+- **IMPORT PICTURE:** turns a picture from your device into a shape.
+- **MASK CREATOR:** draw the shape yourself.
+
+<Screenshot name="mask-new-shape" alt="The picture button, then IMPORT PICTURE and MASK CREATOR" />
+
+In the **Mask Creator**, whatever is **white** becomes the shape.
+
+| Control | What it does |
+|---|---|
+| **PAINT** tab | A brush and an eraser with a **SIZE** slider. **FILL** turns the whole canvas white, so you can erase to carve the shape out. |
+| **TEXT** tab | Type something, pick a font, size and rotate it, drag it into place and tap **PLACE**. **Invert** cuts the letters out instead. |
+| **Undo** / **CLEAR** | Takes back the last step, or wipes the canvas. |
+| **SHOW GRIDS** | Shows your grids behind the canvas, so you can draw to fit them. |
+| **SAVE MASK** | Adds the shape to **MY LIBRARY**. **CANCEL** leaves without saving. |
+
+<Screenshot name="mask-creator" alt="The Mask Creator with a heart drawn in white" />
+
+<Screenshot name="mask-creator-text" alt="The TEXT tab with a font, Invert, PLACE, SIZE and ROTATE" />
+
+## Remove one of your shapes
+
+Press and hold a thumbnail in **MY LIBRARY** for about half a second, then tap **DELETE**. Any shape in a project that was using it falls back to the first built-in shape (the square).
+
+<Screenshot name="mask-delete-button" alt="Press and hold a shape in MY LIBRARY, then confirm DELETE" />
 
 ## Tips
 

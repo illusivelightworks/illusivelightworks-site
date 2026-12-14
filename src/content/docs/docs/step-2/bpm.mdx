@@ -1,0 +1,47 @@
+---
+title: BPM
+description: Set the tempo that beat-driven effects and shaders follow, by tapping along or listening to the music.
+---
+
+import Screenshot from '../../../../components/Screenshot.astro';
+
+The **BPM** tool sets **one tempo for the whole project**. Every control you've put on the beat, in [Effects](/docs/step-2/effects/) or [Shader](/docs/step-2/shader/), follows it.
+
+Pick **BPM** in the **TOOLS** list in [Step 2](/docs/step-2/overview/).
+
+<Screenshot name="effects-tempo" alt="BPM in the TOOLS list, then the TAP button and wave shapes" />
+
+## Set the tempo
+
+The number at the top of the panel is the tempo in beats per minute. It starts at 120.
+
+| Control | What it does |
+|---|---|
+| **TAP** | Tap in time with the music. The tempo comes from your last few taps, and each tap also marks where the beat falls. Stop for two seconds to start a new count. |
+| **- BPM** / **+ BPM** | Fine-tunes by 0.1. Hold to change it faster. |
+| **Listen With Microphone** | The app listens to the music and sets the tempo and beat for you. |
+
+### Listening to the music
+
+The first time, your device asks to use the microphone. The line under the number then says **Listening...**, **Locked on** once it has found the beat, or **No beat** if it can't hear one.
+
+It picks tempos from 70 to 190. Tapping **TAP**, **- BPM** or **+ BPM** switches listening off and puts the tempo back in your hands. Nothing you say or play is recorded or kept.
+
+## Beat wave
+
+The eight shapes at the bottom choose **how** a value travels from one end to the other on each beat. One shape applies to the whole project.
+
+In the order shown: smooth (the default), straight, slow start, slow finish, snap on the beat, steep middle, fast ends, and stepped.
+
+## Put a control on the beat
+
+The BPM tool only sets the tempo. To make something move with it, tap the **BPM** button beside that control in [Effects](/docs/step-2/effects/#follow-the-beat) or [Shader](/docs/step-2/shader/). The button chooses how long one cycle lasts:
+
+| Button shows | One cycle lasts |
+|---|---|
+| **1/4** | 1 beat |
+| **1/2** | 2 beats |
+| **1/1** | 4 beats |
+| **2/1** | 8 beats |
+
+The tempo, the wave shape and the microphone switch are saved with your project.

@@ -37,6 +37,7 @@ export default defineConfig({
 					{ label: 'Warp Paint', slug: 'docs/step-2/warp-paint' },
 					{ label: 'Color', slug: 'docs/step-2/color' },
 					{ label: 'Effects', slug: 'docs/step-2/effects' },
+					{ label: 'BPM', slug: 'docs/step-2/bpm' },
 					{ label: 'Background Key', slug: 'docs/step-2/background-key' },
 					{ label: 'Audio', slug: 'docs/step-2/audio' },
 					{ label: 'Shader', slug: 'docs/step-2/shader' },

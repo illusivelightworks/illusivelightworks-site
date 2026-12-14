@@ -5,8 +5,6 @@ description: Paint organic distortions onto your art to follow curved or uneven 
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-<Screenshot name="warp-paint-direction" alt="The Warp Paint tool with a direction selected" fallback="/img/mac-slide4.png" />
-
 Warp Paint bends the picture wherever you paint. It's for the surfaces four corners can't describe: curves, folds, bumpy walls, objects.
 
 :::note
@@ -16,17 +14,19 @@ Warp Paint is **shared by every grid** in the project. Painting once corrects th
 ## Painting a warp
 
 1. Switch **Enable** on. When it's off, the tool opens but nothing is painted, and the app shows "Warp Paint is off. Turn it on to draw."
-2. Choose a **DIRECTION** with the four arrows. The chosen arrow lights up. This is the way the picture is pushed. Tap it again to deselect.
-3. Set the **Brush Size** and **Brush Strength**.
+2. Choose a **PUSH DIRECTION** with the four arrows. The chosen arrow lights up. This is the way the picture is pushed. Tap it again to deselect.
+3. Set the brush **SIZE** and **STRENGTH** (scroll the panel to reach both).
 4. Drag over the picture. Wherever you paint, the art is pushed in the chosen direction. Paint more in the same place to push further.
 
 A circle shows the size of the brush.
 
+<Screenshot name="warp-paint-direction" alt="Enable switched on and a PUSH DIRECTION chosen" />
+
 ## Seeing what you're doing
 
-**Display Grid Overlay** draws grid lines over every grid while you paint, so you can see exactly how the picture is being bent. It's off by default and also switches off when you hide the controls.
+**Show Grid** draws grid lines over every grid while you paint, so you can see exactly how the picture is being bent. It's off by default and also switches off when you hide the controls.
 
-<Screenshot name="warp-paint-grid-overlay" alt="A painted warp with Display Grid Overlay on" />
+<Screenshot name="warp-paint-grid-overlay" alt="A painted warp with Show Grid on, the grid lines bending where it was painted" />
 
 ## Fixing mistakes
 

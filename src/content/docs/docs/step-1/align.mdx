@@ -5,7 +5,7 @@ description: 'Step 1: fit each grid to your surface with corner pins, nudge arro
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-<Screenshot name="calibration-full" alt="Step 1 with two grids" fallback="/img/mac-slide2.png" />
+<Screenshot name="calibration-full" alt="Step 1 with a cube, one grid on each face" fallback="/img/mac-slide2.png" />
 
 **Step 1** has two parts: you [choose your art](/docs/step-1/artwork/), then line it up with the real surface here. You work on **one grid at a time**, and the grid you're editing is the *active grid*.
 
@@ -34,40 +34,44 @@ Each grid has four **corner pins**. Drag a pin to the matching corner of your su
 
 If a pin is hard to reach, or the grid is partly off-screen:
 
-1. Choose a corner in the **Corner Selection** box on the left.
+1. On the **CORNERS** tab on the left, choose a corner in the **Corner Selection** box.
 2. Tap the **NUDGE** arrows to move that corner. **Hold** an arrow to keep nudging.
 
-Nudging has no limits, so a corner can move beyond the edge of the picture.
+Nudging has no limits, so a corner can move beyond the edge of the picture. **RESET CORNERS** starts the grid over.
+
+<Screenshot name="calibration-corners" alt="The corner pins on the picture, and the CORNERS tab with RESET CORNERS, Corner Selection and NUDGE" caption="Drag a pin, or pick a corner and nudge it." />
 
 ## Moving, scaling and rotating the picture
 
 - **One finger** (or the mouse): drag the grid to move it.
 - **Two fingers:** pinch to scale and twist to rotate.
-- **No pinch available (Mac)?** Switch on **Scale Controls** and/or **Rotation Controls** on the right. An on-screen overlay appears with a width slider, a height slider and a rotation dial, each with arrows for small steps. Hold a control for a moment and the surrounding panels and pins clear away so you can see what you're doing.
+- **No pinch available (Mac)?** Open the **TRANSFORMS** tab on the left. It has a **Scale** slider and a **Rotation** dial, each with arrows for small steps. The chain button keeps width and height together; switch it off to size them separately. Hold a control for a moment and the surrounding panels and pins clear away so you can see what you're doing.
 
-The sliders cover a normal range, but the arrows and gestures can go past the ends.
+The sliders cover a normal range, but the arrows and gestures can go past the ends. The same tab has **LOWER** and **RAISE**, which move the grid behind or in front of the others.
 
-<Screenshot name="calibration-overlay" alt="The scale and rotation controls overlay" />
+<Screenshot name="calibration-overlay" alt="The TRANSFORMS tab with the Scale slider and Rotation dial" />
 
 ## Right-hand panel
 
+<Screenshot name="calibration-right" alt="The Undo and help buttons, and the three switches" />
+
 | Control | What it does |
 |---|---|
-| **Display All Effects** | Turns masks, warp paint, color and the rest on or off so you can see the raw art while aligning. |
-| **Display Grid Overlay** | Draws a grid of lines over the picture so you can judge straightness. |
+| **Undo arrow** | Undoes the last change you made in Step 1. One step only, and it greys out once used. |
+| **?** | A short reminder of the controls, with a link to this page. |
+| **Show All Effects** | Turns masks, warp paint, color and the rest on or off so you can see the raw art while aligning. |
+| **Show Grid Overlay** | Draws a grid of lines over the picture so you can judge straightness. |
 | **Auto Grid Select** | See above. Saved with the project. |
-| **Layer Order** (up/down arrows) | Moves the active grid forward or backward in the stack. |
-| **Rotation Controls / Scale Controls** | Show the transform overlay (above). |
+| **SAVE + CONTINUE** | At the bottom. Saves and moves on to [Step 2](/docs/step-2/overview/). |
 
 ## Left-hand panel
 
 | Control | What it does |
 |---|---|
-| **FULL RESET** | Puts the active grid's corners, position, size and rotation back to the starting state. You can undo it. |
-| **Undo arrow** | Undoes the last change you made in Step 1. One step only, and it greys out once used. |
-| **Corner Selection / NUDGE** | See above. |
+| **CORNERS** tab | **RESET CORNERS** puts the active grid's corners, position, size and rotation back to the start (you can undo it). **Corner Selection** and **NUDGE** move one corner. |
+| **TRANSFORMS** tab | **LOWER** / **RAISE** for layer order, plus **Scale** and **Rotation**. |
 | **BACK** | Leaves Step 1. In a new project it returns to the Main menu. When you came from a saved project it returns to the last saved version. |
-| **SAVE + CONTINUE** | Saves and moves on to [Step 2](/docs/step-2/overview/). |
+| **MAIN MENU** | Back to the Main menu. |
 
 :::tip
 Panels slide out of the way while you drag a pin or use a gesture, and return when you let go. The small chevrons at the edges collapse or expand each panel by hand.

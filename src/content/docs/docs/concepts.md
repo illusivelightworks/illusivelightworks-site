@@ -31,8 +31,8 @@ You can swap the art on a grid without losing its alignment, masks or color sett
 | Feature | Applies to |
 |---|---|
 | Corner pins, position, size, rotation | One grid at a time |
-| Color, Background Key, Audio, Speed | One grid, or all grids with **Modify All Grids** |
-| Shader settings | One grid |
+| Color, Effects, Background Key, Audio, Speed | One grid, or all grids with **Modify All Grids** |
+| Shader settings | One grid, or all shader grids with **Modify All Grids** |
 | **Warp Paint** | **Shared** by every grid in the project |
 | **Masks** | Belong to the project; each mask is switched on for the grids you choose |
 
@@ -42,7 +42,7 @@ You'll see rows of numbered grid buttons in a few places. They do different thin
 
 1. **Step 1 (Align):** the active grid you are aligning.
 2. **Tool panels (Color, Background Key, Audio…):** which grid the tool edits, or *all* grids with **Modify All Grids** on.
-3. **Mask tool, "MASK GRID":** which grids the selected mask applies to. This is not the active grid.
+3. **Mask tool, "MASK ON GRIDS":** which grids the selected mask applies to. This is not the active grid.
 
 ## The two steps
 

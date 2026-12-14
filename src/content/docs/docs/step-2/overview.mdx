@@ -11,7 +11,7 @@ import Screenshot from '../../../../components/Screenshot.astro';
 
 ## Layout
 
-- **Top:** the numbered grid strip (shown for the Mask tool, where it controls *Mask Grid*).
+- **Top:** the numbered grid strip (shown for the Mask tool, where it is **MASK ON GRIDS**).
 - **Left panel:** the controls for the tool you've selected.
 - **Right panel:** the **TOOLS** list and the main buttons.
 - **Bottom bar:** play, pause, timeline and speed. See [Playback bar](/docs/step-2/playback/).
@@ -20,9 +20,11 @@ The small chevrons at the edge of each panel collapse and expand it.
 
 ## Right-panel buttons
 
+<Screenshot name="tools-list-scrolled" alt="The TOOLS list at the top, and scrolled to the bottom" />
+
 | Button | What it does |
 |---|---|
-| **TOOLS** | Pick the tool shown in the left panel: [Mask](/docs/step-2/mask/), [Warp Paint](/docs/step-2/warp-paint/), [Color](/docs/step-2/color/), [Effects](/docs/step-2/effects/), [Background Key](/docs/step-2/background-key/), [Audio](/docs/step-2/audio/), [Shader](/docs/step-2/shader/). Scroll the list if some are out of view. |
+| **TOOLS** | Pick the tool shown in the left panel: [Mask](/docs/step-2/mask/), [Warp Paint](/docs/step-2/warp-paint/), [Color](/docs/step-2/color/), [Effects](/docs/step-2/effects/), [BPM](/docs/step-2/bpm/), [Background Key](/docs/step-2/background-key/), [Audio](/docs/step-2/audio/), [Shader](/docs/step-2/shader/). Scroll the list if some are out of view. |
 | **GRID SETUP** | Goes back to [Step 1](/docs/step-1/align/). |
 | **MAIN MENU** | Returns to the Main menu. |
 | **HIDE CONTROLS** | Hides every control so only the projection remains. **Tap anywhere** to bring them back. |
@@ -32,8 +34,6 @@ The small chevrons at the edge of each panel collapse and expand it.
 :::caution[GRID SETUP discards unsaved changes]
 If you have unsaved changes when you tap **GRID SETUP**, they are thrown away, and Step 1 opens on the last saved version. Save first if you want to keep them.
 :::
-
-<Screenshot name="tools-list-scrolled" alt="The TOOLS list with EFFECTS highlighted" />
 
 ## Undo
 
@@ -50,10 +50,12 @@ The Undo arrow greys out when there is nothing to undo.
 
 Most tools have a **Modify All Grids** switch. Off, the tool changes the grid shown in the panel's grid selector (arrows and a small icon for the grid's type: video, image or shader). On, the change applies to every grid. Turning it on copies the current grid's values to all the others first, and that is undoable.
 
+<Screenshot name="overview-modify-all" alt="The Modify All Grids switch and the grid selector" />
+
 ## Controls that only work for some art
 
 Controls for video (timeline, play/pause, speed, audio) stay on screen for image and shader grids but are disabled. Tap one and the app tells you "This control only works for Video grids". Shader controls do the same for non-shader grids.
 
 ## Casting
 
-A **Cast** button sends the projection to an AirPlay screen. See [Casting to a screen](/docs/casting/).
+On devices that can cast, a **Cast** button beside the Undo arrow sends the projection to an AirPlay screen. See [Casting to a screen](/docs/casting/).
