@@ -23,7 +23,8 @@ Use the **import icon** on the Saved Projects screen and choose a file. Or open 
 The file is small (usually about 1 MB) because it holds the *project*, not the videos:
 
 - grid alignment, size, rotation and layer order
-- color, background key, speed, audio and shader settings
+- color, effects, background key, speed, audio and shader settings
+- the playlists your grids play, and the addresses of [links](/docs/step-1/links/)
 - masks, shapes (including your custom shapes) and which grids each affects
 - Warp Paint
 
@@ -34,6 +35,7 @@ Videos, images and downloads are **not** inside it.
 - You always get a **new** project, and nothing existing is overwritten. If the name is taken, "(imported)" is added.
 - **Library videos** you don't have yet download automatically in the background, with progress messages. (Open the artwork picker once while online if the app says the artwork list isn't on your device yet.)
 - **Online videos** are looked up and downloaded the same way.
+- **Video links** are added to the **LINKS** tab and stream from the web. GIF and picture links need downloading there.
 - **Your own media** can't travel. If you have an import with the same name, kind and length it's linked automatically; otherwise the grid shows "no media" and you can pick the art again with **CHANGE ART**.
 - **Different screen shape:** the project is re-fitted to your screen so the layout is preserved, with bars where the original screen didn't reach.
 - A file that is damaged or from a newer app version is refused with a message, and nothing changes. If you're told to update the app, do that and try again.

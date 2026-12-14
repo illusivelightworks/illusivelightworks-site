@@ -27,6 +27,8 @@ export default defineConfig({
 				]},
 				{ label: 'Step 1: Align', items: [
 					{ label: 'Choose artwork', slug: 'docs/step-1/artwork' },
+					{ label: 'Links', slug: 'docs/step-1/links' },
+					{ label: 'Playlists (Pro)', slug: 'docs/step-1/playlists' },
 					{ label: 'Align your grids', slug: 'docs/step-1/align' },
 				]},
 				{ label: 'Step 2: Refine', items: [
@@ -34,6 +36,7 @@ export default defineConfig({
 					{ label: 'Mask', slug: 'docs/step-2/mask' },
 					{ label: 'Warp Paint', slug: 'docs/step-2/warp-paint' },
 					{ label: 'Color', slug: 'docs/step-2/color' },
+					{ label: 'Effects', slug: 'docs/step-2/effects' },
 					{ label: 'Background Key', slug: 'docs/step-2/background-key' },
 					{ label: 'Audio', slug: 'docs/step-2/audio' },
 					{ label: 'Shader', slug: 'docs/step-2/shader' },
