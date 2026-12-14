@@ -3,6 +3,8 @@ title: Playlists
 description: Make one grid change between videos, pictures and shaders by itself, with transitions. A Pro feature.
 ---
 
+import Screenshot from '../../../../components/Screenshot.astro';
+
 A **playlist** is a list of artwork that plays one after another on a grid, over and over. It can mix videos, pictures and shaders.
 
 :::note
@@ -10,6 +12,8 @@ Playlists are a **Pro** feature and need version 1.6.4 or later. On the free pla
 :::
 
 ## Make a playlist
+
+<Screenshot name="playlists-tab" alt="The PLAYLISTS tab with the NEW button highlighted" />
 
 1. Open the [artwork picker](/docs/step-1/artwork/) and go to the **PLAYLISTS** tab.
 2. Tap **NEW**, give it a name and tap **CREATE**.
@@ -19,11 +23,15 @@ Playlists are a **Pro** feature and need version 1.6.4 or later. On the free pla
 
 You can also start from step 3: tap **+**, then **NEW PLAYLIST**.
 
+<Screenshot name="playlists-add" alt="The + button beside SELECT, then the ADD TO PLAYLIST list" caption="Tap +, then tap the playlist." />
+
 Artwork has to be on your device before you can add it, so tap **DOWNLOAD** first if you see it. A [streamed link](/docs/step-1/links/) can be added without downloading. The same piece can only be in a playlist once, and a playlist can't go inside another playlist.
 
 :::tip
 To build playlists without opening a project, tap **ARTWORK** on the Main menu.
 :::
+
+<Screenshot name="playlists-artwork-button" alt="The ARTWORK button at the top right of the Main menu" />
 
 ## Put it on a grid
 
@@ -34,6 +42,8 @@ It plays in [Step 1](/docs/step-1/align/) and [Step 2](/docs/step-2/overview/). 
 To stop, give the grid other artwork with **CHANGE ART**.
 
 ## Arrange the items
+
+<Screenshot name="playlists-items" alt="The trash can, shuffle, arrow and X buttons highlighted" />
 
 | Control | What it does |
 |---|---|
@@ -51,9 +61,13 @@ With **MODIFY ALL** on, one setting covers every item:
 
 Turn **MODIFY ALL** off to give each item its own length or its own **PLAY ONCE** switch.
 
+<Screenshot name="playlists-timing" alt="MODIFY ALL off, with a PLAY ONCE switch and length on each item" />
+
 ## Shape and transition
 
 These are under the preview picture.
+
+<Screenshot name="playlists-shape" alt="ASPECT, TRANSITION and the transition length under the preview" />
 
 - **ASPECT**: the shape of the playlist's frame: **1:1**, **16:9**, **9:16**, **4:3** or **3:4**. Every item is scaled to fill that shape and trimmed at the edges, never stretched, so your corner alignment stays right from one item to the next.
 - **TRANSITION**: how one item turns into the next. Choose **CUT**, **DISSOLVE** (the default), **WIPE**, **SLIDE**, **ZOOM**, **IRIS**, **RIPPLE**, **PIXELATE**, **BURN**, **LIGHT SWEEP**, **TWIRL**, **PRISM**, **LUMA** or **LIQUID**.
